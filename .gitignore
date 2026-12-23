@@ -1,0 +1,4 @@
+backup_*.sql
+.env
+.vscode/
+Thumbs.db
